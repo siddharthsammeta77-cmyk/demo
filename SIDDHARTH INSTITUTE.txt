@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SIDDHARTH INSTITUTE PARBHANI- Admission</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f8fb;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #004aad;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+        }
+        .form-container {
+            background: white;
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        input[type="submit"] {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #004aad;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SIDDHARTH INSTITUTE</h1>
+    <p>Empowering Future Leaders</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#admission">Admission</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>SIDDHARTH INSTITUTE is committed to academic excellence and holistic development of students through innovative and inclusive education.</p>
+</section>
+
+<section id="admission">
+    <h2>Admission Form</h2>
+    <div class="form-container">
+        <form action="#" method="post">
+            <label for="name">Student's Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="grade">Grade Applying For:</label>
+            <select id="grade" name="grade" required>
+                <option value="">--Select Grade--</option>
+                <option value="Nursery">BACHELOR OF ARTS (BA)</option>
+                <option value="KG">MASTER OF BUSINESS ADMINISTRATION (MBA)</option>
+                <option value="1">BACHELOR OF LAWS(LLB)</option>
+                <option value="2">BACHELOR OF SCIENCE(BSc)</option>
+                <option value="3">DOCTOR OF PHILOSOPHY(PhD)</option>
+                <option value="4">BACHELOR OF COMPUTER SCIENCE(BCS)</option>
+                <option value="5">BACHELOR OF COMPUTER APPLICATION(BCA)</option>
+            </select>
+
+            <label for="parent">Parent/Guardian Name:</label>
+            <input type="text" id="parent" name="parent" required>
+
+            <label for="phone">Contact Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email">
+
+            <label for="address">Residential Address:</label>
+            <textarea id="address" name="address" rows="4" required></textarea>
+
+            <input type="submit" value="Submit Application">
+        </form>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: siddharthsammeta62@gmail.com | Phone: +91 7249659779</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 SIDDHARTH INSTITUTE. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
